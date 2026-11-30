@@ -13,6 +13,13 @@
 
 I build AI systems in Berlin: local-first tools, deterministic guardrails around AI, and commit logs that read like a story. I study computer science at CODE University and run Morgana Studio.
 
+<table><tr>
+<td width="140" align="center"><a href="https://github.com/Malek1414/heartgold"><img src="https://raw.githubusercontent.com/Malek1414/heartgold/main/assets/heartgold-logo-animated.gif" width="120" alt="heartgold: a pumping golden heart"></a></td>
+<td><b>Featured: <a href="https://github.com/Malek1414/heartgold">heartgold</a></b><br>
+Coding agents that have to prove it. Point it at a repo and a goal; it races agents in isolated worktrees and keeps only changes proven better on inputs they never saw. Rust 405x, JavaScript 62x, Go SemVer from an empty stub.<br>
+<code>/plugin marketplace add Malek1414/heartgold</code></td>
+</tr></table>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg?v=gym">
   <img alt="" src="assets/readme/divider-light.svg?v=gym" width="100%">
