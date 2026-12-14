@@ -1,14 +1,14 @@
 {
-  "built": "2026-11-23",
-  "mine": 2054,
-  "others": 6442,
-  "repos": 61,
+  "built": "2026-12-14",
+  "mine": 2468,
+  "others": 6493,
+  "repos": 65,
   "rows": [
     {
-      "label": "33 private repos",
+      "label": "36 private repos",
       "kind": "private",
-      "mine": 1199,
-      "others": 6000
+      "mine": 1638,
+      "others": 6331
     },
     {
       "label": "google-door",
@@ -23,10 +23,10 @@
       "others": 0
     },
     {
-      "label": "17 more public repos",
+      "label": "18 more public repos",
       "kind": "public",
-      "mine": 110,
-      "others": 16
+      "mine": 99,
+      "others": 11
     },
     {
       "label": "MOZCODE",
@@ -55,7 +55,7 @@
     {
       "label": "Malek1414.github.io",
       "kind": "public",
-      "mine": 54,
+      "mine": 56,
       "others": 0
     },
     {
@@ -63,12 +63,6 @@
       "kind": "public",
       "mine": 52,
       "others": 7
-    },
-    {
-      "label": "hoopergpt",
-      "kind": "public",
-      "mine": 38,
-      "others": 280
     },
     {
       "label": "neurotree",
@@ -79,8 +73,14 @@
     {
       "label": "heartgold",
       "kind": "public",
-      "mine": 35,
+      "mine": 36,
       "others": 0
+    },
+    {
+      "label": "taxfix-cursor-hackathon",
+      "kind": "public",
+      "mine": 21,
+      "others": 5
     }
   ]
 }
