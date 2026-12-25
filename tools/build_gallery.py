@@ -13,7 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 FEATURED = [
-    "nightcrawler", "social-chrome", "MOZCODE", "keychat", "code-hackathon-project", "f1-predictions",
+    "nightcrawler", "social-chrome", "MOZCODE", "keychat", "f1-predictions",
     "Offerprofi", "starry", "slack-mcp-code", "taxfix-cursor-hackathon", "ORACLE",
     "prince-of-bel-hair", "finance-wizz", "vidbridge-public-video-demo", "stowage-dist", "Malek1414.github.io",
 ]
