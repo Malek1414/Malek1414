@@ -1,14 +1,14 @@
 {
-  "built": "2026-12-21",
-  "mine": 2536,
-  "others": 6493,
+  "built": "2026-12-28",
+  "mine": 2627,
+  "others": 6497,
   "repos": 67,
   "rows": [
     {
       "label": "38 private repos",
       "kind": "private",
-      "mine": 1701,
-      "others": 6331
+      "mine": 1844,
+      "others": 6335
     },
     {
       "label": "google-door",
@@ -19,13 +19,13 @@
     {
       "label": "stem",
       "kind": "public",
-      "mine": 119,
+      "mine": 120,
       "others": 0
     },
     {
       "label": "18 more public repos",
       "kind": "public",
-      "mine": 100,
+      "mine": 93,
       "others": 11
     },
     {
@@ -41,12 +41,6 @@
       "others": 0
     },
     {
-      "label": "SCIO",
-      "kind": "public",
-      "mine": 72,
-      "others": 0
-    },
-    {
       "label": "Offerprofi",
       "kind": "public",
       "mine": 60,
@@ -55,7 +49,7 @@
     {
       "label": "Malek1414.github.io",
       "kind": "public",
-      "mine": 57,
+      "mine": 59,
       "others": 0
     },
     {
@@ -67,13 +61,13 @@
     {
       "label": "neurotree",
       "kind": "public",
-      "mine": 38,
+      "mine": 40,
       "others": 3
     },
     {
       "label": "heartgold",
       "kind": "public",
-      "mine": 36,
+      "mine": 39,
       "others": 0
     },
     {
@@ -81,6 +75,12 @@
       "kind": "public",
       "mine": 21,
       "others": 5
+    },
+    {
+      "label": "Malek1414",
+      "kind": "public",
+      "mine": 19,
+      "others": 0
     }
   ]
 }
